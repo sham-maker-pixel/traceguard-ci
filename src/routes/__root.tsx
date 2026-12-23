@@ -81,10 +81,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "PromptShield CI" },
+      { title: "TraceGuard CI" },
       { name: "description", content: "Deterministic AI agent red-teaming and prompt-injection defense." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "PromptShield CI" },
+      { property: "og:title", content: "TraceGuard CI" },
       { property: "og:description", content: "Deterministic AI agent red-teaming and prompt-injection defense." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
