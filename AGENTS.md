@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## App architecture
+- Keep the deterministic audit, guardrail patterns, presets, and CI export in src/lib/audit.ts; both browser scores and exported checks must share the same rules. No model API calls are used because audits must work offline without credentials.
